@@ -13,8 +13,8 @@ Hi! I'm **ShadowDemonHD**, a developer currently working toward a university deg
 <img src="assets/h-projects-en.svg" width="100%" alt="01 Projects">
 
 <p align="center">
-  <a href="https://shadowdemonhd.vercel.app"><img src="assets/card-site-en.svg" width="49%" alt="Website on Vercel"></a>
-  <img src="assets/card-gravastar-en.svg" width="49%" alt="Gravastar: stream control app in Python with OBS widgets">
+  <a href="https://shadowdemonhd.vercel.app"><img src="assets/card-site-en.svg" width="400" alt="Website on Vercel: dotted black hole, Twitch and Minecraft stats"></a>
+  <img src="assets/card-gravastar-en.svg" width="400" alt="Gravastar: stream control app in Python with OBS widgets, a chat bot, donations, song requests and VOD uploads to YouTube">
 </p>
 
 <img src="assets/h-stack-en.svg" width="100%" alt="02 Stack">

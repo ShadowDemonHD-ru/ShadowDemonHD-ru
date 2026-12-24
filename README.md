@@ -13,8 +13,8 @@
 <img src="assets/h-projects.svg" width="100%" alt="01 Проекты">
 
 <p align="center">
-  <a href="https://shadowdemonhd.vercel.app"><img src="assets/card-site.svg" width="49%" alt="Сайт на Vercel"></a>
-  <img src="assets/card-gravastar.svg" width="49%" alt="Gravastar: пульт стрима на Python с виджетами для OBS">
+  <a href="https://shadowdemonhd.vercel.app"><img src="assets/card-site.svg" width="400" alt="Сайт на Vercel: чёрная дыра из точек, статистика Twitch и Minecraft"></a>
+  <img src="assets/card-gravastar.svg" width="400" alt="Gravastar: пульт стрима на Python с виджетами для OBS, ботом для чата, донатами, заказом музыки и выгрузкой записей на YouTube">
 </p>
 
 <img src="assets/h-stack.svg" width="100%" alt="02 Стек">
